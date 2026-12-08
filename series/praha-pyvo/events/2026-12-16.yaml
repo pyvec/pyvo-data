@@ -1,0 +1,55 @@
+name: Pražské Pyvo
+city: praha
+start: 2026-12-16 18:30:00
+venue: na-venecku
+topic: "Python pod nánosem AI"
+number: 187
+description: |
+
+  ### Co tě čeká
+  
+  Řekli jsme si, pojďme se sejít zase na Věnečku nad Pythonem, no spíš pojďme se podívat, jestli ho pod tím nánosem AI je ještě vidět.
+
+  Sraz je v 18:30 hodin Na Věnečku. Čeká nás přednáška Kateřiny Fajmanové o roboautíčku Franta (ovládaném malým coding modelem na ESP32) a diskuze o Pythonu/AI.
+
+  Lightning talk můžeš mít i ty! Registrace nutná na [Lightning Talks – bit.ly/prpylight](https://bit.ly/prpylight).
+
+  ### What to expect
+  
+  We decided to meet again at Věneček over Python – or rather to see if Python is still visible under the layer of AI.
+
+  We meet at 18:30 at the club Na Věnečku. Expect a talk by Kateřina Fajmanová about the Franta robot car (controlled by a small coding model on ESP32) and a discussion about Python/AI.
+
+  You can have a lightning talk as well – please register at [Lightning Talks – bit.ly/prpylight](https://bit.ly/prpylight).
+
+  ### Obecné 
+  - Na Pyvu jsou přednášky většinou česky, pokud přijde někdo, kdo česky nerozumí, přepneme do angličtiny, pokud se na to přednášející cítí.
+  - Kromě nealko a alko pití je možné se Na Věnečku najíst. Nabídka je proměnlivá a obvykle jde o 4 až 7 jídel od toastu, párků, přes bramborák se zelím, dršťkovou polévku a smažák v housce až po guláš nebo řízek.
+  - **Nezapomeň s sebou vzít hotovost – neberou karty.**
+  - Na Věnečku zavírají o půlnoci.
+  
+  ### General
+  - Talks at Pyvo are mostly in Czech but if there’s somebody who doesn’t understand Czech, talks are switched to English if the speaker is able to.
+  - **Cash only payments – club doesn’t accept cards.**
+  - Besides both soft drinks and beer it's possible to eat at the club. Choice is variable and consists of 4 to 7 options ranging from toast, sausages and soup to fried cheese in a bun, goulash or schnitzel.
+  - Club closes at midnight.
+
+talks:
+- title: "Franta: roboautíčko ovládané malým coding modelem do esp32"
+  speakers:
+    - Kateřina Fajmanová
+  description: |
+    Přednáška o roboautíčku Franta, které je ovládané malým coding modelem na ESP32.
+
+- title: "Diskuze o Pythonu/AI"
+  description: |
+    Volná diskuze o Pythonu a AI.
+
+- title: "Lightning talks"
+  lightning: true
+  speakers:
+    - you!
+  description: |
+    Svůj Lightning talk si přihlaste na tradiční adrese https://bit.ly/prpylight.
+    
+    You can do your Lightning talk too: add it to https://bit.ly/prpylight.
