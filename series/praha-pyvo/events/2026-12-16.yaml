@@ -1,0 +1,55 @@
+name: Pražské Pyvo
+city: praha
+start: 2026-12-16 18:30:00
+venue: na-venecku
+topic: "Python pod nánosem AI a vánoční tradice"
+number: 187
+description: |
+
+  Řekli jsme si, pojďme se sejít zase na Věnečku nad Pythonem, no spíš pojďme se podívat, jestli ho pod tím nánosem AI je ještě vidět. A navíc, Vánoce jsou čas tradic a vánoční Pyvo je tradičně hardwarové. Také máte doma šuplík plný HW pokladů, udělátek, hejblátek, tlačítek, tišťáků, robotů, her, konzolí, Arduin a jiného zábavného balastu? Roky si říkáte: „to se přeci bude jednou hodit!?“ A ono skutečně bude! Přineste vaše hračky na tradiční Vánoční Pyvo. Můžete je ostatním ukázat nebo i vyměnit či prodat za jiné.
+
+  Tradičně bude jedna delší přednáška, ve které nám **Kateřina Fajmanová** řekne něco o **roboautíčku Franta (ovládaném malým coding modelem na ESP32)**, následovaná **diskuzí o Pythonu/AI**. Nadto můžete mít kratší talky na (nejen) hardwarová témata i vy! Svůj Lightning talk si přihlaste na tradiční adrese [Lightning Talks – bit.ly/prpylight](https://bit.ly/prpylight).
+
+  A netradiční výčet tradic nekončí, sejdeme se totiž (skoro) tradičně v klubu **Na Věnečku od 18:30**.
+
+  P.S. Kdo má samolepky a nechce je, ať přinese samolepky. Kdo nemá samolepky a chce je, ten si je odnese. A nebo vymění. Burza samolepek bude též!
+
+  We decided to meet again at Věneček over Python – or rather to see if Python is still visible under the layer of AI. Besides, Christmas is a time of traditions and Christmas Pyvo is traditionally about hardware. Do you have a drawer full of HW treasures, gadgets, gizmos, buttons, PCBs, robots, games, consoles, Arduinos and other fun junk? For years you've been telling yourself: "this will come in handy one day!?" And it will! Bring your toys to the traditional Christmas Pyvo. You can show them off, swap them or sell them.
+
+  Traditionally, there will be one longer talk, in which **Kateřina Fajmanová** will tell us about the **Franta robot car (controlled by a small coding model on ESP32)**, followed by a **discussion about Python/AI**. On top of that, you can give a short talk on (not only) hardware topics too! Register your lightning talk at the traditional address [Lightning Talks – bit.ly/prpylight](https://bit.ly/prpylight).
+
+  And the untraditional list of traditions doesn't end there, because we meet (almost) traditionally at the club **Na Věnečku from 18:30**.
+
+  P.S. If you have some stickers and you don't want them, bring them! If you don't have any and you want them, take them with you! Or swap. There will be a sticker swap too!
+
+  ### Obecné 
+  - Na Pyvu jsou přednášky většinou česky, pokud přijde někdo, kdo česky nerozumí, přepneme do angličtiny, pokud se na to přednášející cítí.
+  - Kromě nealko a alko pití je možné se Na Věnečku najíst. Nabídka je proměnlivá a obvykle jde o 4 až 7 jídel od toastu, párků, přes bramborák se zelím, dršťkovou polévku a smažák v housce až po guláš nebo řízek.
+  - **Nezapomeň s sebou vzít hotovost – neberou karty.**
+  - Na Věnečku zavírají o půlnoci.
+  
+  ### General
+  - Talks at Pyvo are mostly in Czech but if there’s somebody who doesn’t understand Czech, talks are switched to English if the speaker is able to.
+  - **Cash only payments – club doesn’t accept cards.**
+  - Besides both soft drinks and beer it's possible to eat at the club. Choice is variable and consists of 4 to 7 options ranging from toast, sausages and soup to fried cheese in a bun, goulash or schnitzel.
+  - Club closes at midnight.
+
+talks:
+- title: "Franta: roboautíčko ovládané malým coding modelem do esp32"
+  speakers:
+    - Kateřina Fajmanová
+  description: |
+    Přednáška o roboautíčku Franta, které je ovládané malým coding modelem na ESP32.
+
+- title: "Diskuze o Pythonu/AI"
+  description: |
+    Volná diskuze o Pythonu a AI.
+
+- title: "Lightning talks"
+  lightning: true
+  speakers:
+    - you!
+  description: |
+    Svůj Lightning talk si přihlaste na tradiční adrese https://bit.ly/prpylight.
+    
+    You can do your Lightning talk too: add it to https://bit.ly/prpylight.
